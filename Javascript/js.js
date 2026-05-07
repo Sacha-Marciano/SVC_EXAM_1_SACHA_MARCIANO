@@ -19,4 +19,7 @@ const suites = (arr, num) => {
   return suitesNumber;
 };
 
-suites([5, 1, 2, "a", 3], 7);
+// suites([1, 2, 3, 4, 5, 1], 6); // 2 suites are equal to 6
+// suites([5, 1, 2, 4, 3], 7); // 2 suites are equal to 7
+// suites([5, 1, 2, 4], 7); // 1 suite are equal to 7
+// suites([5, 1, 2, "a", 3], 7); // Throws error
