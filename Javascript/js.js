@@ -2,7 +2,7 @@ const suites = (arr, num) => {
   let suitesNumber = 0;
 
   for (i = 0; i < arr.length; i++) {
-    if (typeof arr[i] !== "number") break;
+    if (typeof arr[i] !== "number") throw new Error("Not a number");
 
     let total = arr[i];
 
@@ -19,4 +19,4 @@ const suites = (arr, num) => {
   return suitesNumber;
 };
 
-suites([5, 1, 2, 4, 3], 7);
+suites([5, 1, 2, "a", 3], 7);
