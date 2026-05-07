@@ -7,9 +7,9 @@ interface Product  {
 
 type Products = Product[]
 
-function sortAvailableProducts(products : Products){
+function sortAvailableProducts(products : Products) : Products{
 
-   let availableProducts = products.filter(product => product.isAvailable);
+   let availableProducts : Products = products.filter(product => product.isAvailable);
 
    availableProducts.sort((a : Product , b : Product ) => a.price - b.price)
 
